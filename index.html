@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+<div class="container">
+    <form class="formulaire-contact">
+        <h2>Contact Us</h2>
+
+        <div class="nom-prenom">
+            <div class="section-nom-prenom">
+                <label>First Name <span>*</span></label>
+                <input type="text" required>
+            </div>
+
+            <div class="section-nom-prenom">
+                <label>Last Name <span>*</span></label>
+                <input type="text" required>
+            </div>
+        </div>
+
+        <div class="email">
+            <label>Email Address <span>*</span></label>
+            <input type="email" required>
+        </div>
+
+        <div class="message">
+            <label>Query Type <span>*</span></label>
+            
+            <div class="radio-group">
+                <label class="radio-card">
+                    <input type="radio" name="query" required>
+                    <span>General Enquiry</span>
+                </label>
+
+                <label class="radio-card">
+                    <input type="radio" name="query" required>
+                    <span>Support Request</span>
+                </label>
+            </div>
+        </div>
+
+        <div class="message">
+            <label>Message <span>*</span></label>
+            <textarea required></textarea>
+        </div>
+
+        <label class="checkbox">
+            <input type="checkbox">
+            <span>I consent to being contacted by the team</span>
+        </label>
+
+        <button type="submit">Submit</button>
+
+    </form>
+</div>
+
+</body>
+</html>
